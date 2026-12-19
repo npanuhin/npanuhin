@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846.4" height="30">
+  <style>/* .bar_piece {
+	transition: 0.1s transform ease-in-out;
+	transform-origin: center center;
+	transform-box: fill-box;
+}
+
+.bar_piece:hover {
+	transform: scaleY(1.1);
+}
+ */
+
+text {
+	font-family: -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji";
+	font-size: 13px;
+}</style>
+  <mask id="bar_border_radius">
+    <rect width="846.4" height="8" fill="#fff" rx="4.0" />
+  </mask>
+  <g mask="url(#bar_border_radius)" transform="translate(0,0)">
+    <rect class="bar_piece" x="0.0" width="256.029" height="8" fill="#3572A5" />
+    <rect class="bar_piece" x="256.029" width="245.046" height="8" fill="#f34b7d" />
+    <rect class="bar_piece" x="501.075" width="99.509" height="8" fill="#e34c26" />
+    <rect class="bar_piece" x="600.584" width="71.208" height="8" fill="#3178c6" />
+    <rect class="bar_piece" x="671.792" width="44.273" height="8" fill="#b07219" />
+    <rect class="bar_piece" x="716.065" width="32.5" height="8" fill="#4F5D95" />
+    <rect class="bar_piece" x="748.565" width="28.457" height="8" fill="#f1e05a" />
+    <rect class="bar_piece" x="777.022" width="20.05" height="8" fill="#663399" />
+    <rect class="bar_piece" x="797.072" width="19.782" height="8" fill="#A97BFF" />
+    <rect class="bar_piece" x="816.854" width="6.608" height="8" fill="#c6538c" />
+    <rect class="bar_piece" x="823.462" width="3.986" height="8" fill="#239dad" />
+    <rect class="bar_piece" x="827.448" width="3.569" height="8" fill="#db5855" />
+    <rect class="bar_piece" x="831.017" width="3.202" height="8" fill="#DA3434" />
+    <rect class="bar_piece" x="834.219" width="2.442" height="8" fill="#555555" />
+    <rect class="bar_piece" x="836.661" width="1.966" height="8" fill="#74283c" />
+    <rect class="bar_piece" x="838.627" width="1.691" height="8" fill="#89e051" />
+    <rect class="bar_piece" x="840.318" width="1.691" height="8" fill="#C1F12E" />
+    <rect class="bar_piece" x="842.009" width="1.562" height="8" fill="#012456" />
+    <rect class="bar_piece" x="843.571" width="1.34" height="8" fill="#DAE1C2" />
+    <rect class="bar_piece" x="844.911" width="1.082" height="8" fill="#3D6117" />
+    <rect class="bar_piece" x="845.993" width="0.17" height="8" fill="#427819" />
+    <rect class="bar_piece" x="846.163" width="0.135" height="8" fill="#5e5086" />
+    <rect class="bar_piece" x="846.298" width="0.062" height="8" fill="#6E4C13" />
+    <rect class="bar_piece" x="846.36" width="0.04" height="8" fill="#000080" />
+  </g>
+  <g transform="translate(0,24)">
+    <text x="108.014" fill="rgb(139, 148, 158)">Python</text>
+    <text x="365.552" fill="rgb(139, 148, 158)">C++</text>
+    <text x="533.829" fill="rgb(139, 148, 158)">HTML</text>
+    <text x="681.928" fill="rgb(139, 148, 158)">Java</text>
+  </g>
+</svg>
