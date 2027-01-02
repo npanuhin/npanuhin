@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846.4" height="30"><style>/* .bar_piece {
+	transition: 0.1s transform ease-in-out;
+	transform-origin: center center;
+	transform-box: fill-box;
+}
+
+.bar_piece:hover {
+	transform: scaleY(1.1);
+}
+ */
+
+text {
+	font-family: -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji";
+	font-size: 13px;
+}</style><mask id="bar_border_radius"><rect width="846.4" height="8" fill="#fff" rx="4.0" /></mask><g mask="url(#bar_border_radius)" transform="translate(0,0)"><rect class="bar_piece" x="0.0" width="252.514" height="8" fill="#3572A5" /><rect class="bar_piece" x="252.514" width="241.137" height="8" fill="#f34b7d" /><rect class="bar_piece" x="493.651" width="98.812" height="8" fill="#e34c26" /><rect class="bar_piece" x="592.463" width="70.0" height="8" fill="#3178c6" /><rect class="bar_piece" x="662.463" width="43.567" height="8" fill="#b07219" /><rect class="bar_piece" x="706.03" width="34.705" height="8" fill="#f1e05a" /><rect class="bar_piece" x="740.735" width="31.982" height="8" fill="#4F5D95" /><rect class="bar_piece" x="772.717" width="21.014" height="8" fill="#663399" /><rect class="bar_piece" x="793.731" width="19.467" height="8" fill="#A97BFF" /><rect class="bar_piece" x="813.198" width="6.502" height="8" fill="#c6538c" /><rect class="bar_piece" x="819.7" width="3.923" height="8" fill="#239dad" /><rect class="bar_piece" x="823.623" width="3.512" height="8" fill="#db5855" /><rect class="bar_piece" x="827.135" width="3.151" height="8" fill="#DA3434" /><rect class="bar_piece" x="830.286" width="2.672" height="8" fill="#012456" /><rect class="bar_piece" x="832.958" width="2.403" height="8" fill="#555555" /><rect class="bar_piece" x="835.361" width="1.984" height="8" fill="#dea584" /><rect class="bar_piece" x="837.345" width="1.935" height="8" fill="#74283c" /><rect class="bar_piece" x="839.28" width="1.714" height="8" fill="#89e051" /><rect class="bar_piece" x="840.994" width="1.664" height="8" fill="#C1F12E" /><rect class="bar_piece" x="842.658" width="1.318" height="8" fill="#DAE1C2" /><rect class="bar_piece" x="843.976" width="1.065" height="8" fill="#3D6117" /><rect class="bar_piece" x="845.041" width="0.998" height="8" fill="#000080" /><rect class="bar_piece" x="846.039" width="0.167" height="8" fill="#427819" /><rect class="bar_piece" x="846.206" width="0.133" height="8" fill="#5e5086" /><rect class="bar_piece" x="846.339" width="0.061" height="8" fill="#6E4C13" /></g><g transform="translate(0,24)"><text x="106.257" fill="rgb(139, 148, 158)">Python</text><text x="360.083" fill="rgb(139, 148, 158)">C++</text><text x="526.057" fill="rgb(139, 148, 158)">HTML</text><text x="672.247" fill="rgb(139, 148, 158)">Java</text></g></svg>
